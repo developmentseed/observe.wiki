@@ -1,5 +1,3 @@
-# Observe v0.2-rc User Manual
-
 ## Outline
 1. Introduction
 2. Getting around Observe
