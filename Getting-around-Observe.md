@@ -3,7 +3,7 @@ Observe has a simple interface that uses components that mobile phone map users 
 ### Explore 
 When Observe starts, it takes the user to the Explore screen with a map of the user’s current location. The map has controls to change the base layer between raster map and satellite imagery, as well as a locate button that sets the map view back to the user’s location.
 
-![](https://paper-attachments.dropbox.com/s_F93699907F08C9A5CFEA336B060601FC1F56081D6CDCD065E76BFC67A1561305_1555326584074_Screenshot_1555325690.png)
+<img src="https://user-images.githubusercontent.com/12634024/83361359-6e398600-a356-11ea-839b-b6218e20209f.png" width="273">
 
 
 ### Your Contributions
@@ -21,10 +21,10 @@ Offline map data is managed through this screen. The user can see a list of all 
 ### Account
 The Account screen allows the user to sign-in to OSM and see their account information, and also logout when required.
 
-![](https://paper-attachments.dropbox.com/s_F93699907F08C9A5CFEA336B060601FC1F56081D6CDCD065E76BFC67A1561305_1555328864874_Screenshot_1555328801.png)
+<img src="https://user-images.githubusercontent.com/12634024/83361408-bf497a00-a356-11ea-97f2-cbb7d24b0b76.png" width="273">
 
 
 ### Settings
 This screen displays some advanced data management functions, only to be used if Observe is unable to function due to an unknown error. 
 
-![](https://paper-attachments.dropbox.com/s_F93699907F08C9A5CFEA336B060601FC1F56081D6CDCD065E76BFC67A1561305_1555328910197_Screenshot_1555328894.png)
+<img src="https://user-images.githubusercontent.com/12634024/83361438-fc157100-a356-11ea-9475-c61b451c3d52.png" width="273">
