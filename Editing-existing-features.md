@@ -26,6 +26,7 @@ _add a gif_
 ### Adding a node
 - In the edit way mode, new nodes can be added only to existing ways
 - Move the crosshair to the desired way, and notice the snapping node 
+- Snapping nodes are styled differently - if a new node is going to be created it's shown as a white circle. In case it's snapping to an existing node, it'll be a blue circle
 - Press '+' to add a new node at that location
 
 _add a gif_
@@ -50,6 +51,7 @@ _add a gif_
 - Merging allows to remove duplicates and snap one node over another. In most cases, merging would delete the source node
 - In the edit way mode, select any node of the way
 - Move the crosshair over the node to be merged to
+- Snapping nodes are styled differently - if a new node is going to be created it's shown as a white circle. In case it's snapping to an existing node, it'll be a blue circle
 - Press the 'Move' button to merge the nodes
 
 _add a gif_
