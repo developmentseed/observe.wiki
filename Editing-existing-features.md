@@ -15,8 +15,38 @@ _add a gif for moving POI_
 ## Editing geometry of lines and polygons
 - Select a line or polygon
 - In the feature detail screen, press 'Edit coordinates'. If the Edit coordinates button is not available it is because Observe currently doesn't support editing MultiPolygons and MultiLineStrings.
-- In the Edit way mode, select any node of the way to move, delete or merge. 
-- To add a new node, bring the crosshair to the way being edited, or any way nearby and press + to snap to a node as displayed.
+- Select any node to move, delete or merge. Or add new nodes.
 - When done, press the 'tick' button to continue.
+
+_add a gif_
+
+### Adding a node
+- In the edit way mode, new nodes can be added only to existing ways
+- Move the crosshair to the desired way, and notice the snapping node 
+- Press '+' to add a new node at that location
+
+_add a gif_
+
+### Moving a node
+- In the edit way mode, select any node of the way 
+- Move the crosshair to the desired location
+- Press the 'Move' button to relocate the node
+- The map will now render changes to the way as well as any other ways that the selected node is a member of
+
+_add a gif_
+
+### Deleting a node
+- In the edit way mode, select any node of the way
+- Press the 'Trash' button to delete this node from the way
+- The map will render the changes to the way as well as any other ways shared by this node
+- Note that a line with less than 2 nodes and a polygon with less than 3 nodes will be deleted 
+
+_add a gif_
+
+### Merging a node
+- Merging allows to remove duplicates and snap one node over another. In most cases, merging would delete the source node
+- In the edit way mode, select any node of the way
+- Move the crosshair over the node to be merged to
+- Press the 'Move' button to merge the nodes
 
 _add a gif_
