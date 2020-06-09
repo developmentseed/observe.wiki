@@ -11,7 +11,7 @@
 - To change the location of a point, press ‘Edit coordinates’. Move the crosshair to the desired location, and confirm by pressing the ‘tick’ button
 - When done editing, press the ‘tick’ button, enter an optional changeset comment, and press save
 
-_add a gif for moving POI_
+![](https://user-images.githubusercontent.com/12634024/84176333-3665c900-aa4f-11ea-8c02-f0048cdecf10.gif)
 
 ## Editing geometry of lines and polygons
 - Select a line or polygon
@@ -29,7 +29,8 @@ _add a gif_
 - Snapping nodes are styled differently - if a new node is going to be created it's shown as a white circle. In case it's snapping to an existing node, it'll be a blue circle
 - Press '+' to add a new node at that location
 
-_add a gif_
+![add-node-way](https://user-images.githubusercontent.com/12634024/84179300-bd1ca500-aa53-11ea-98ad-5b8c73440e4b.gif)
+
 
 ### Moving a node
 - In the edit way mode, select any node of the way 
@@ -37,7 +38,7 @@ _add a gif_
 - Press the 'Move' button to relocate the node
 - The map will now render changes to the way as well as any other ways that the selected node is a member of
 
-_add a gif_
+![move-way-node](https://user-images.githubusercontent.com/12634024/84179000-50090f80-aa53-11ea-986a-7f579879ffc3.gif)
 
 ### Deleting a node
 - In the edit way mode, select any node of the way
@@ -45,7 +46,7 @@ _add a gif_
 - The map will render the changes to the way as well as any other ways shared by this node
 - Note that a line with less than 2 nodes and a polygon with less than 3 nodes will be deleted 
 
-_add a gif_
+![way-delete-node](https://user-images.githubusercontent.com/12634024/84179533-1d134b80-aa54-11ea-8282-72635505b53d.gif)
 
 ### Merging a node
 - Merging allows to remove duplicates and snap one node over another. In most cases, merging would delete the source node
