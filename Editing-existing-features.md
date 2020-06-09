@@ -21,7 +21,7 @@
 
 When editing members of a relation, a warning is presented to the user at all times. Deleting, merging, and changing the preset of a feature is not allowed when they are part of a relation.
 
-_add a gif_
+![edit-way-polygon](https://user-images.githubusercontent.com/12634024/84199371-0b8d6c00-aa73-11ea-9f1f-a5e20d6d495c.gif)
 
 ### Adding a node
 - In the edit way mode, new nodes can be added only to existing ways
@@ -55,4 +55,4 @@ _add a gif_
 - Snapping nodes are styled differently - if a new node is going to be created it's shown as a white circle. In case it's snapping to an existing node, it'll be a blue circle
 - Press the 'Move' button to merge the nodes
 
-_add a gif_
+![merge-way-nodes](https://user-images.githubusercontent.com/12634024/84202534-5066d200-aa76-11ea-8127-7fcd5e8c0fdc.gif)
