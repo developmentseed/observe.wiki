@@ -9,5 +9,5 @@
 - Add an optional changeset comment, and press save
 - The changeset will be uploaded immediately if there’s network connectivity, or stored and uploaded at a later time
 
-![s_F93699907F08C9A5CFEA336B060601FC1F56081D6CDCD065E76BFC67A1561305_1555328714010_Kapture+2019-04-15+at+17 14 59](https://user-images.githubusercontent.com/371666/57284637-34546c80-70cf-11e9-8075-d434080f6ed6.gif)
+![Add Point](https://user-images.githubusercontent.com/12634024/84098390-1d203680-a9d5-11ea-8516-5c2a6522b065.gif)
 
