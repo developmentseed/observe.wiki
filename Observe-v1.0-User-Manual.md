@@ -14,10 +14,10 @@
 ## Introduction
 Observe is a field mapping tool for OSM that supports offline mapping. Observe is built to make the process of mobile editing simple through careful user interface and usability design.
 
-<img src="https://user-images.githubusercontent.com/12634024/83361343-4c400380-a356-11ea-8069-d09556a46337.png" width="290">
-
 <img src="https://paper-attachments.dropbox.com/s_F93699907F08C9A5CFEA336B060601FC1F56081D6CDCD065E76BFC67A1561305_1555325852187_Screenshot_1555325696.png" width="300">
+
+<img src="https://user-images.githubusercontent.com/12634024/83361343-4c400380-a356-11ea-8069-d09556a46337.png" width="290">
 
 Observe allows the mapper to create new `nodes`, and create, modify and delete existing `ways`. Observe v0.2.0 now supports creating ways, but does not yet support editing `relations`. This version of Observe supports downloading map data for offline mapping, and upload edits when the mapper is back online.
  
-Observe v0.2.0 works on Android 5 and above, and iOS.
+Observe v0.1.0 works on Android 5 and above, and iOS.
