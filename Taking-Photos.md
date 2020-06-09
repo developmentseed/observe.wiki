@@ -3,7 +3,7 @@
 - Then take a picture and enter an optional description
 - If authenticated with the Observe API, photos will be automatically uploaded. Otherwise, you can retry uploading from the Your Photos screen
 
-![take-photo](https://user-images.githubusercontent.com/371666/70525686-e4aab780-1b6d-11ea-8a75-e43155d5367e.gif)
+![take-photo](https://user-images.githubusercontent.com/12634024/83423406-ec4e6900-a3f8-11ea-9642-a1c8448cbb57.gif)
 
 ### Take the photo of a feature
 
@@ -12,4 +12,4 @@
 - Add a description, and press the tick icon to save
 - Once uploaded to the Observe API, these photos can be viewed and downloaded through the Dashboard for further editing
 
-![take-photo-feature](https://user-images.githubusercontent.com/371666/70525815-30f5f780-1b6e-11ea-9ed5-9294a787d00e.gif)
+![take-photo-feature](https://user-images.githubusercontent.com/12634024/83423672-4ea76980-a3f9-11ea-8c2c-0d53386d9a3c.gif)
