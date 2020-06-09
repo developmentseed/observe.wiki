@@ -3,7 +3,7 @@
 2. [Viewing feature details](https://github.com/developmentseed/observe/wiki/Viewing-feature-details)
 3. [Adding a point](https://github.com/developmentseed/observe/wiki/Adding-a-point)
 4. [Adding a way](https://github.com/developmentseed/observe/wiki/Adding-a-way)
-5. [Editing an existing feature](https://github.com/developmentseed/observe/wiki/Editing-an-existing-feature)
+5. [Editing existing features](https://github.com/developmentseed/observe/wiki/Editing-existing-features)
 6. [Offline mapping](https://github.com/developmentseed/observe/wiki/Offline-Mapping)
 7. [Managing your edits](https://github.com/developmentseed/observe/wiki/Managing-your-Edits)
 8. [Authenticating with Observe API](https://github.com/developmentseed/observe/wiki/Logging-into-the-Observe-API)
