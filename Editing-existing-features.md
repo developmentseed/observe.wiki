@@ -3,6 +3,7 @@
 - Press the ‘pencil’ button to start editing
 - Edit attributes by adding new fields, removing existing tags, or introducing additional tags
 - To change the preset of the feature, press the preset icon. Then follow steps similar to adding a new feature.
+- Chanding preset of a feature that is part of a relation is currently not allowed.
 
 ![](https://user-images.githubusercontent.com/12634024/84068303-c136bd00-a996-11ea-9f52-3363ec5b036c.gif)
 
@@ -17,6 +18,8 @@ _add a gif for moving POI_
 - In the feature detail screen, press 'Edit coordinates'. If the Edit coordinates button is not available it is because Observe currently doesn't support editing MultiPolygons and MultiLineStrings.
 - Select any node to move, delete or merge. Or add new nodes.
 - When done, press the 'tick' button to continue.
+
+When editing members of a relation, a warning is presented to the user at all times. Deleting, merging, and changing the preset of a feature is not allowed when they are part of a relation.
 
 _add a gif_
 
