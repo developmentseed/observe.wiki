@@ -15,7 +15,7 @@
 
 ## Editing geometry of lines and polygons
 - Select a line or polygon
-- In the feature detail screen, press 'Edit coordinates'. If the Edit coordinates button is not available it is because Observe currently doesn't support editing MultiPolygons and MultiLineStrings.
+- In the feature detail screen, press 'Edit geometry'. If the Edit coordinates button is not available it is because Observe currently doesn't support editing MultiPolygons and MultiLineStrings.
 - Select any node to move, delete or merge. Or add new nodes.
 - When done, press the 'tick' button to continue.
 
