@@ -3,7 +3,7 @@
 - Press the ‘pencil’ button to start editing
 - Edit attributes by adding new fields, removing existing tags, or introducing additional tags
 - To change the preset of the feature, press the preset icon. Then follow steps similar to adding a new feature.
-- Chanding preset of a feature that is part of a relation is currently not allowed.
+- Changing the preset of a feature that is part of a relation is currently not allowed.
 
 ![](https://user-images.githubusercontent.com/12634024/84068303-c136bd00-a996-11ea-9f52-3363ec5b036c.gif)
 
