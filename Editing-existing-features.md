@@ -55,4 +55,4 @@ When editing members of a relation, a warning is presented to the user at all ti
 - Snapping nodes are styled differently - if a new node is going to be created it's shown as a white circle. In case it's snapping to an existing node, it'll be a blue circle
 - Press the 'Move' button to merge the nodes
 
-![merge-way-nodes](https://user-images.githubusercontent.com/12634024/84202534-5066d200-aa76-11ea-8127-7fcd5e8c0fdc.gif)
+![merge-way-nodes](https://user-images.githubusercontent.com/371666/84269233-912e1c00-ab46-11ea-8e03-7802c37ecc64.gif)
