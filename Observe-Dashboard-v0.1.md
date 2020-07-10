@@ -1,5 +1,5 @@
 
-The Observe Dashboard will show all photos and traces uploaded by users of the Observe Mobile.
+The Observe Dashboard will show all photos and traces uploaded by users of the Observe Mobile. The default Observe Dashboard is http://observe-dev.surge.sh/
 
 ## Working with Photos
 
